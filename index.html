@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cups</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+</head>
+<body>
+    <article>
+        <section id="dashboard">
+            <span id="level">level</span>
+            <div class="coin">c</div>
+            <span id="score">score: 0</span>
+        </section>
+        <section id="cnt">
+            <!-- This holds the cups -->
+            <div class="cup c1">1</div>
+            <div class="cup c2">2</div>
+            <div class="cup c3">3</div>
+        </section>
+        <section id="control">
+            <select name="level">
+                <option value="800">Easy</option>
+                <option value="500">Medium</option>
+                <option value="300">Hard</option>
+            </select>
+            <button onclick="start()">Start</button>
+        </section>
+    </article>
+    <script src="main.js">
+    </script>
+</body>
+</html>
